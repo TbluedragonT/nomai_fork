@@ -1,0 +1,3 @@
+function t(e,a){return{customHTMLBodyEnd:`<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js">
+<\/script>`,description:"nomAI's experimental vision is to be the 'nexus' for on-chain intelligence in the emerging agentic space. By building around its existing custom data architecture stack; processing real-time and historical on-chain data",favicon:"https://framerusercontent.com/assets/gqhgeSYRol8qIIHc7siOD2rdaQ.png",robots:"max-image-preview:large",socialImage:"https://framerusercontent.com/assets/JBTPfgQWwZJLDa51zPHgJPcQqsc.png",title:"nomAI: the agentic future for on-chain data"}}export{t as a};
+//# sourceMappingURL=chunk-DVDVYYJA.mjs.map
